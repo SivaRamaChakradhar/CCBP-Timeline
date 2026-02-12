@@ -1,0 +1,35 @@
+.project-card {
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.image {
+  width: 100%;
+  padding-bottom: 20px;
+}
+
+.project-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 20px;
+}
+
+.project-name {
+  font-size: 34px;
+  font-family: 'Roboto';
+}
+
+.duration {
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  font-weight: 600;
+  gap: 10px;
+}
+
+.url {
+  font-size: 24px;
+  color: #0967d2;
+  font-weight: 600;
+}
