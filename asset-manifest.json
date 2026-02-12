@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/CCBP-Timeline/static/css/main.63a5d8fd.chunk.css",
+    "main.js": "/CCBP-Timeline/static/js/main.4b33ddf8.chunk.js",
+    "main.js.map": "/CCBP-Timeline/static/js/main.4b33ddf8.chunk.js.map",
+    "runtime-main.js": "/CCBP-Timeline/static/js/runtime-main.71dc01db.js",
+    "runtime-main.js.map": "/CCBP-Timeline/static/js/runtime-main.71dc01db.js.map",
+    "static/js/2.24e3b484.chunk.js": "/CCBP-Timeline/static/js/2.24e3b484.chunk.js",
+    "static/js/2.24e3b484.chunk.js.map": "/CCBP-Timeline/static/js/2.24e3b484.chunk.js.map",
+    "index.html": "/CCBP-Timeline/index.html",
+    "static/css/main.63a5d8fd.chunk.css.map": "/CCBP-Timeline/static/css/main.63a5d8fd.chunk.css.map",
+    "static/js/2.24e3b484.chunk.js.LICENSE.txt": "/CCBP-Timeline/static/js/2.24e3b484.chunk.js.LICENSE.txt"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.71dc01db.js",
+    "static/js/2.24e3b484.chunk.js",
+    "static/css/main.63a5d8fd.chunk.css",
+    "static/js/main.4b33ddf8.chunk.js"
+  ]
+}
